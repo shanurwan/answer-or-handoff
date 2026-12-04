@@ -1,0 +1,8 @@
+anthropic>=0.75
+beautifulsoup4==4.14.*
+fastapi==0.124.*
+fastembed==0.7.*
+httpx==0.28.*
+numpy==2.*
+rank-bm25==0.2.2
+uvicorn==0.38.*
